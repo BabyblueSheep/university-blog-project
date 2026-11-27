@@ -1,0 +1,21 @@
+<%- include('partials/header') %>
+
+<div class="
+bg-gray-100
+min-h-screen h-full p-3
+shadow-xl">
+
+<h2 class="
+text-5xl font-bold
+"><%-title%></h2>
+
+<p class=""><span class="text-gray-600 italic">Written by </span><%-author%></p>
+<p class="text-gray-600 italic"><%-date.toLocaleDateString()%></p>
+
+<br />
+
+<p><%-content%></p>
+
+</div>
+
+<%- include('partials/footer') %>

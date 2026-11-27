@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="/css/output.css" rel="stylesheet">
+</head>
+
+
+
+<body class="
+bg-gray-300 text-gray-800
+w-2/3
+mx-auto 
+">
+
+<header class="
+m-2 p-1
+flex items-center
+">
+
+<a 
+href="/"
+class="
+block
+text-4xl font-bold text-center
+my-2
+flex-none
+">My Blog</a>
+
+<div class="
+text-lg
+flex-auto
+flex justify-end
+">
+    <a href="/blogs">Posts</a>&nbsp;•&nbsp;
+    <% if (username === null) {%>
+        <a href="/log-in">Log In</a>
+    <%} else {%>
+        <form action="/log-out" method="POST" class="inline">
+            <button href="/log-out"
+            class="
+            cursor-pointer">
+                Log Out
+            </a>
+        </form>
+    <%}%>
+</div>
+
+</header>
+
+<main class="
+min-h-screen h-full
+my-2 p-4
+bg-gray-200
+font-sans
+shadow-xl
+">  

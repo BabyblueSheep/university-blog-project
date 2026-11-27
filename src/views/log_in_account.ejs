@@ -1,0 +1,63 @@
+<%- include('partials/header') %>
+
+<div class="
+w-1/2 mx-auto
+bg-gray-100
+p-3
+shadow-xl">
+
+<div class="
+mb-8">
+<h1 class="
+text-center
+text-2xl font-bold
+">
+    Log In
+</h1>
+
+<% if (error !== null) {%>
+    <p class="
+    text-center text-red-700
+    ">
+        <%-error%>
+    </p>
+<%}%>
+
+</div>
+
+<form action="/log-in" method="post" class="
+flex flex-col items-center gap-0">
+    <label for="username" class="
+    text-xl font-bold">
+        Username
+    </label>
+
+    <input type="text" id="username" name="username" 
+    class="
+    py-1 px-2
+    bg-white
+    border rounded border-gray-300"/>
+
+    <label for="password" class="
+    text-xl font-bold">
+        Password
+    </label>
+
+    <input type="password" id="password" name="password" 
+    class="
+    py-1 px-2
+    bg-white
+    border rounded border-gray-300"/>
+    <br />
+    
+    <input type="submit" value="Log In" class="
+    bg-blue-400
+    rounded
+    text-white font-bold
+    px-2 py-1" />
+
+</form>
+
+</div>
+
+<%- include('partials/footer') %>

@@ -1,0 +1,33 @@
+<%- include('partials/header') %>
+
+<div>
+    <% if (username !== null) {%>
+        <a href="/add-post" class="
+        block w-full mb-4
+        bg-blue-400
+        rounded
+        text-white font-bold text-2xl text-center
+        ">
+            Create Post
+        </a>
+    <%}%>
+    
+    <% posts.sort((a, b) => b.date - a.date);%>
+    <% posts.forEach(element => { %>
+        <%let shortContent = element.content;%>
+        <%if (shortContent.length > 256) {%>
+            <%shortContent = shortContent.substring(0, 256 - 1) + "...";%>
+        <%}%>
+        <%-include('partials/blog_element.ejs', {
+            id: element.id,
+            title: element.title,
+            author: element.author,
+            date: element.date,
+            content: shortContent,
+        }) %>
+        <br />
+    <%});%>
+    
+</div>
+
+<%- include('partials/footer') %>
